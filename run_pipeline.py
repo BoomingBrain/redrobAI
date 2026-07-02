@@ -357,7 +357,7 @@ def main():
     args = parser.parse_args()
 
     print("Loading JD...")
-    with open('/Users/ayushrai/.gemini/antigravity-ide/brain/642adc40-9a86-4262-84cb-4611c6b3577d/scratch/job_description.txt', 'r') as f:
+    with open('./job_description.txt', 'r') as f:
         jd_text = f.read()
     
     print(f"Loading Candidates DataFrame from {args.candidates}...")
