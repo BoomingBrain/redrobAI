@@ -24,8 +24,8 @@ team_members:
 # ============================================================================
 # Code and reproducibility
 # ============================================================================
-github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
-sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+github_repo: "https://github.com/BoomingBrain/redrobAI"
+sandbox_link: "https://colab.research.google.com/drive/1eBR-4P0nsJbpgi8-QEiKkpVybzaNPcaH?usp=sharing"
 reproduce_command: "python run_pipeline.py --candidates ./candidates.jsonl --out ./submission.csv"
 
 # ============================================================================
