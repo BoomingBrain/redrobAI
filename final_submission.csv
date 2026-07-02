@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0002025,1,0.9225334671020511,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0061257,2,0.8405369519766569,Bonus alignment points for LLM fine-tuning.
+CAND_0046525,3,0.8399972531935573,"Possesses solid technical foundation including Elasticsearch, Redux. Notice period of 60 days exceeds ideal 30-day target."
+CAND_0077337,4,0.8363246671110394,Hits the sweet spot with 7.0 years of experience. Notice period of 60 days exceeds ideal 30-day target.
+CAND_0046064,5,0.8038079828435183,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0081846,6,0.7621612475909293,Bonus alignment points for LLM fine-tuning.
+CAND_0011687,7,0.7403003249627351,"Possesses solid technical foundation including Tensorflow, Opensearch."
+CAND_0006567,8,0.6830186144833825,Hits the sweet spot with 7.9 years of experience. Notice period of 60 days exceeds ideal 30-day target.
+CAND_0018499,9,0.6357358715273065,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0080766,10,0.6237867934459448,Bonus alignment points for LLM fine-tuning.
+CAND_0037980,11,0.5954328482893111,"Possesses solid technical foundation including Lora, Search Infrastructure."
+CAND_0030031,12,0.5907629433837533,Hits the sweet spot with 5.7 years of experience.
+CAND_0071974,13,0.5897786148905755,Demonstrates strong alignment with core IR and retrieval requirements. Notice period of 45 days exceeds ideal 30-day target.
+CAND_0030468,14,0.5864111384667456,Bonus alignment points for Strong Open-Source contributions. Notice period of 45 days exceeds ideal 30-day target.
+CAND_0079284,15,0.5823324387962223,"Possesses solid technical foundation including Recommendation Systems, Scikit-Learn."
+CAND_0000031,16,0.5589899992664159,Hits the sweet spot with 6.0 years of experience. Notice period of 60 days exceeds ideal 30-day target.
+CAND_0099806,17,0.5571768128871919,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0062247,18,0.5446089148521424,Bonus alignment points for LLM fine-tuning.
+CAND_0068351,19,0.5431069313184321,"Possesses solid technical foundation including Pgvector, Deep Learning. Lack of open-source validation (GitHub score -1) noted, though production experience aligns well."
+CAND_0052328,20,0.537665018799305,Hits the sweet spot with 6.5 years of experience.
+CAND_0020708,21,0.5290465428078174,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0055905,22,0.5284202970707507,"Lack of open-source validation (GitHub score -1) noted, though production experience aligns well. Bonus alignment points for LLM fine-tuning."
+CAND_0036437,23,0.5229973513582348,"Possesses solid technical foundation including Go, Kubeflow."
+CAND_0061655,24,0.5214055216312409,Brings 4.6 years of relevant experience to the table.
+CAND_0036184,25,0.5142339470386506,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0086022,26,0.5096156498596072,Bonus alignment points for LLM fine-tuning.
+CAND_0049538,27,0.5027159214019776,"Possesses solid technical foundation including Llamaindex, Feature Engineering."
+CAND_0064326,28,0.48245640376339866,Notice period of 45 days exceeds ideal 30-day target. Hits the sweet spot with 7.6 years of experience.
+CAND_0064270,29,0.4780120822365583,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0075249,30,0.4771146476268768,Notice period of 45 days exceeds ideal 30-day target. Bonus alignment points for LLM fine-tuning.
+CAND_0005260,31,0.47010321812286954,"Possesses solid technical foundation including Statistical Modeling, Mlops."
+CAND_0065195,32,0.46730696082115186,Notice period of 45 days exceeds ideal 30-day target. Hits the sweet spot with 5.1 years of experience.
+CAND_0041669,33,0.4637593850765191,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0007009,34,0.44905974407377824,Bonus alignment points for LLM fine-tuning.
+CAND_0052682,35,0.4440011013507843,"Possesses solid technical foundation including Statistical Modeling, Qlora."
+CAND_0093193,36,0.43676531680673353,Notice period of 45 days exceeds ideal 30-day target. Hits the sweet spot with 7.9 years of experience.
+CAND_0079387,37,0.4328926419496537,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0078492,38,0.42314858633279806,Bonus alignment points for LLM fine-tuning.
+CAND_0057563,39,0.4225605480149388,"Possesses solid technical foundation including Deep Learning, Speech Recognition."
+CAND_0006418,40,0.4202980867862105,Notice period of 60 days exceeds ideal 30-day target. Hits the sweet spot with 5.7 years of experience.
+CAND_0022812,41,0.4039448633171618,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0081686,42,0.40391455732584003,Notice period of 60 days exceeds ideal 30-day target. Bonus alignment points for LLM fine-tuning.
+CAND_0066999,43,0.39765833094652003,"Possesses solid technical foundation including Image Classification, Opensearch."
+CAND_0093912,44,0.3976064079487323,Hits the sweet spot with 5.3 years of experience.
+CAND_0018549,45,0.39687051943540574,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0076163,46,0.39274896883606897,Notice period of 60 days exceeds ideal 30-day target. Bonus alignment points for Learning-to-Rank.
+CAND_0008239,47,0.387127541077137,"Possesses solid technical foundation including Milvus, Computer Vision."
+CAND_0040887,48,0.38348453026771534,Brings 4.7 years of relevant experience to the table.
+CAND_0050454,49,0.3794603633796573,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0051615,50,0.3765706545114518,Notice period of 60 days exceeds ideal 30-day target. Bonus alignment points for LLM fine-tuning.
+CAND_0027691,51,0.37245580174773923,"Possesses solid technical foundation including Sap, Lora."
+CAND_0053695,52,0.3681522804915905,Hits the sweet spot with 5.8 years of experience.
+CAND_0044222,53,0.3680042316466571,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0041610,54,0.36449942944049823,Bonus alignment points for LLM fine-tuning.
+CAND_0042029,55,0.35660816527403894,"Possesses solid technical foundation including Yolo, Pytorch."
+CAND_0075439,56,0.35591169767975805,Brings 4.3 years of relevant experience to the table.
+CAND_0015528,57,0.35396543741226194,Demonstrates strong alignment with core IR and retrieval requirements.
+CAND_0054394,58,0.35054663693904864,Bonus alignment points for LLM fine-tuning.
+CAND_0020877,59,0.34790560695514083,"Possesses solid technical foundation including Qlora, Kubeflow."
+CAND_0060054,60,0.34195597997456784,"Lack of open-source validation (GitHub score -1) noted, though production experience aligns well. Hits the sweet spot with 6.4 years of experience."
+CAND_0068811,61,0.3385638931149242,"Marginal fit due to concerns: Response rate is historically low (42%), which is a logistical risk. 8.0 yrs exp baseline."
+CAND_0010685,62,0.33670668925085667,"Marginal fit due to concerns: Lack of open-source validation (GitHub score -1) noted, though production experience aligns well. 6.7 yrs exp baseline."
+CAND_0078042,63,0.330108185930559,"Baseline fit with 4.7 yrs exp, lacking strong signals."
+CAND_0003977,64,0.32267037702351814,Marginal fit due to concerns: Notice period of 45 days exceeds ideal 30-day target. 4.6 yrs exp baseline.
+CAND_0088025,65,0.3220760111415759,Marginal fit due to concerns: Notice period of 90 days exceeds ideal 30-day target. 8.6 yrs exp baseline.
+CAND_0045250,66,0.31839915539605024,"Marginal fit due to concerns: Lack of open-source validation (GitHub score -1) noted, though production experience aligns well. 6.6 yrs exp baseline."
+CAND_0030348,67,0.3154321985542773,Marginal fit due to concerns: Notice period of 45 days exceeds ideal 30-day target. 4.5 yrs exp baseline.
+CAND_0011432,68,0.31331273005306726,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 7.6 yrs exp baseline.
+CAND_0078002,69,0.3123046931051463,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 6.3 yrs exp baseline.
+CAND_0014440,70,0.3108618535995483,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 6.4 yrs exp baseline.
+CAND_0009024,71,0.30842259414196016,"Marginal fit due to concerns: Response rate is historically low (46%), which is a logistical risk. 5.2 yrs exp baseline."
+CAND_0051292,72,0.30774442462921126,"Fallback option offering 5.2 yrs exp, lacking strong signals."
+CAND_0030953,73,0.3073350920811295,Marginal fit due to concerns: Notice period of 45 days exceeds ideal 30-day target. 7.8 yrs exp baseline.
+CAND_0041594,74,0.3071474989791513,"Baseline fit with 4.3 yrs exp, lacking strong signals."
+CAND_0017960,75,0.30680320057868965,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 7.7 yrs exp baseline.
+CAND_0037566,76,0.303961853608489,"Fallback option offering 6.9 yrs exp, lacking strong signals."
+CAND_0091909,77,0.3039601112455129,Marginal fit due to concerns: Notice period of 45 days exceeds ideal 30-day target. 6.9 yrs exp baseline.
+CAND_0013613,78,0.3032354370969907,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 4.7 yrs exp baseline.
+CAND_0054123,79,0.29948044306375093,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 4.7 yrs exp baseline.
+CAND_0053591,80,0.29713223012566564,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 5.3 yrs exp baseline.
+CAND_0008295,81,0.2932597841260581,Marginal fit due to concerns: Notice period of 45 days exceeds ideal 30-day target. 6.5 yrs exp baseline.
+CAND_0042506,82,0.29142059163093553,"Marginal fit due to concerns: Response rate is historically low (48%), which is a logistical risk. 4.2 yrs exp baseline."
+CAND_0075574,83,0.2905540840879083,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 5.7 yrs exp baseline.
+CAND_0008425,84,0.28897840946204967,Marginal fit due to concerns: Notice period of 90 days exceeds ideal 30-day target. 7.8 yrs exp baseline.
+CAND_0068932,85,0.2886740482273041,"Baseline fit with 5.2 yrs exp, lacking strong signals."
+CAND_0061265,86,0.28745929746776827,Marginal fit due to concerns: Notice period of 120 days exceeds ideal 30-day target. 6.6 yrs exp baseline.
+CAND_0054829,87,0.2834602566981687,Marginal fit due to concerns: Notice period of 45 days exceeds ideal 30-day target. 5.7 yrs exp baseline.
+CAND_0038368,88,0.2803679629887342,"Fallback option offering 5.4 yrs exp, lacking strong signals."
+CAND_0087364,89,0.2796007338363647,"Marginal fit due to concerns: Response rate is historically low (48%), which is a logistical risk. 4.9 yrs exp baseline."
+CAND_0037160,90,0.2699495208855897,"Baseline fit with 6.0 yrs exp, lacking strong signals."
+CAND_0051004,91,0.26864281283426283,"Marginal fit due to concerns: Response rate is historically low (41%), which is a logistical risk. 4.7 yrs exp baseline."
+CAND_0049771,92,0.26620615411654114,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 5.0 yrs exp baseline.
+CAND_0061339,93,0.2632605962008238,Marginal fit due to concerns: Notice period of 90 days exceeds ideal 30-day target. 4.2 yrs exp baseline.
+CAND_0007596,94,0.26304663663081446,Marginal fit due to concerns: Notice period of 45 days exceeds ideal 30-day target. 4.4 yrs exp baseline.
+CAND_0058688,95,0.2629596771329642,"Baseline fit with 6.7 yrs exp, lacking strong signals."
+CAND_0079064,96,0.2621248698258586,Marginal fit due to concerns: Notice period of 120 days exceeds ideal 30-day target. 5.2 yrs exp baseline.
+CAND_0098454,97,0.2583419498294592,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 6.6 yrs exp baseline.
+CAND_0081852,98,0.2581363016188145,Marginal fit due to concerns: Notice period of 45 days exceeds ideal 30-day target. 5.9 yrs exp baseline.
+CAND_0013665,99,0.25798564661568407,"Baseline fit with 5.2 yrs exp, lacking strong signals."
+CAND_0024990,100,0.2576670753523707,Marginal fit due to concerns: Notice period of 60 days exceeds ideal 30-day target. 5.2 yrs exp baseline.

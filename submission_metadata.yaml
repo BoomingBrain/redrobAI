@@ -1,0 +1,77 @@
+# Redrob Hackathon — Submission Metadata
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "Raptor"
+
+primary_contact:
+  name: "Ayush Rai"
+  email: "ayushrai23@iitk.ac.in"
+  phone: "+91-9870369625"
+
+team_members:
+  - name: "Vatsal"
+    email: "vatsalreliable2122@gmail.com"
+    role: "ML Engineer"
+team_members:
+  - name: "Prateek"
+    email: "prateekr23@iitk.ac.in"
+    role: "ML Engineer"
+team_members:
+  - name: "Vineet Nagrale"
+    email: "vineetma23@iitk.ac.in"
+    role: "ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+reproduce_command: "python run_pipeline.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "MacBook Pro"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "macOS"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Gemini as an AI coding assistant (Advanced Agentic Coding) to write the 
+  ranking algorithms, merge scripts, and manage the Git repository setup.
+  No candidate data from the JSONL was fed to the LLM during runtime.
+
+# ============================================================================
+# Approach summary (optional but recommended)
+# ============================================================================
+methodology_summary: |
+  Two-stage CPU-bound deterministic ranker. Stage 1 extracts core text fields and applies
+  strict honeypot filters (Title Trap, Ghost Candidate Trap, Wrapper Trap) before using
+  a highly optimized TF-IDF sparse dot product for semantic scoring. The top 1,000 are
+  then loaded into Stage 2 for rigorous feature analysis (title chasing, open source 
+  contributions, JD constraints). Final scoring is multiplicative and deterministic.
+  Execution time is under 90 seconds for 100K candidates on standard CPU.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
