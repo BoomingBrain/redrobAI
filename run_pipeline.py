@@ -16,6 +16,7 @@ def process_candidates(jd_text: str, candidates_df: pd.DataFrame) -> pd.DataFram
     Filters honeypots, performs fast sparse retrieval (TF-IDF), applies penalty multipliers,
     and returns the top 1,000 most relevant candidates for Stage 2.
     """
+    candidates_df = candidates_df.copy()
     # 1. The Title Trap
     non_eng_pattern = r'(?i)\b(?:manager|marketing|recruiter)\b'
     eng_pattern = r'(?i)\b(?:engineer|developer|mle)\b'
@@ -436,7 +437,10 @@ def main():
     # Sort and pick top 100
     top_100 = stage2_df.nlargest(100, 'final_stage2_score').copy()
     top_100 = top_100.sort_values(['final_stage2_score', 'candidate_id'], ascending=[False, True])
-    top_100['rank'] = range(1, 101)
+    
+    # Add final rank based on actual length
+    num_final = len(top_100)
+    top_100['rank'] = range(1, num_final + 1)
     
     print("Generating Fact-Based Reasoning...")
     for idx, row in top_100.iterrows():
