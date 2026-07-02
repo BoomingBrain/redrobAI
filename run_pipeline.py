@@ -361,7 +361,11 @@ def main():
         jd_text = f.read()
     
     print(f"Loading Candidates DataFrame from {args.candidates}...")
-    raw_df = pd.read_json(args.candidates, lines=True)
+    try:
+        raw_df = pd.read_json(args.candidates, lines=True)
+    except ValueError:
+        print("Standard JSON detected (fallback from JSONL).")
+        raw_df = pd.read_json(args.candidates)
     
     # ----------------------------------------
     # STAGE 1: Process from 100k to 1000
